@@ -1,3 +1,14 @@
+    ****Application**** : is a deployment agnostic abstract class provided by JAX-RS for configuring 
+                        and registering the components of a JAX-RS application and it's also used 
+                        to supply additional metadata to the application.
+          Application subclasses can be annotated with @ApplicationPath, defining the base URI for 
+          the JAX-RS resource classes (classes annotated with @Path). Application subclasses are instantiated 
+          once when the web application starts and they are managed by the JAX-RS runtime.
+
+          If no resource classes or providers are registered, the JAX-RS runtime will scan the classpath 
+          for JAX-RS components and will register them automatically. But registering the required resources 
+          manually is strongly encouraged.
+
     This sample application has covered the below features
 
         1)Creating user defined exception
