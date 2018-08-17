@@ -1,4 +1,4 @@
-    ****Application**** : is a deployment agnostic abstract class provided by JAX-RS for configuring 
+    **Application** : is a deployment agnostic abstract class provided by JAX-RS for configuring 
                         and registering the components of a JAX-RS application and it's also used 
                         to supply additional metadata to the application.
           Application subclasses can be annotated with @ApplicationPath, defining the base URI for 
