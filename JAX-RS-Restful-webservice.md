@@ -1,4 +1,6 @@
-    **Application** : is a deployment agnostic abstract class provided by JAX-RS for configuring 
+   **Application**  
+            
+          is a deployment agnostic abstract class provided by JAX-RS for configuring 
                         and registering the components of a JAX-RS application and it's also used 
                         to supply additional metadata to the application.
           Application subclasses can be annotated with @ApplicationPath, defining the base URI for 
@@ -9,7 +11,7 @@
           for JAX-RS components and will register them automatically. But registering the required resources 
           manually is strongly encouraged.
 
-    This sample application has covered the below features
+  This sample application has covered the below features
 
         1)Creating user defined exception
         2)Registering existing exceptions to the restul service
@@ -18,11 +20,12 @@
         5)Deploying war file directly to the autodeploy folder of the application server.
         6)Mapping JSON to the POJO in the restful request using 'jersey-media-moxy' jar.
 
-    To list the documentation of this service:
-         deploy the service to either payara or openliberty and access:
+  To list the documentation of this service:
+         
+       deploy the service to either payara or openliberty and access:
                http://localhost:8080/openapi  
 
-    Rest end points: 
+  Rest end points: 
 
         GET:   http://localhost:8080/moviedirectory/rest/directoryservice
                  Headers:content-type - application/json
