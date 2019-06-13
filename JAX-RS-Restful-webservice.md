@@ -41,3 +41,7 @@ deploy the service to either payara or openliberty and access:
 
         GET:   http://localhost:8080/moviedirectory/rest/directoryservice/price/0
                  Headers:content-type - application/json
+
+       Server Sent Events(SSE):
+               http://localhost:8080/moviedirectory/rest/events/read
+
