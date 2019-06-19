@@ -22,26 +22,36 @@ deploy the service to either payara or openliberty and access:
 
        Rest end points: 
 
-        GET:   http://localhost:8080/moviedirectory/rest/directoryservice
+        GET:   http://localhost:8080/moviedirectory/rest/directory
                  Headers:content-type - application/json
 
-        POST: http://localhost:8080/moviedirectory/rest/directoryservice/movie
+        POST: http://localhost:8080/moviedirectory/rest/directory/movie
                  Headers:content-type - application/json
                  Body: {
                         	"number":"3",
                         	"title":"Matrix"
                        }
 
-        PUT:   http://localhost:8080/moviedirectory/rest/directoryservice/movie
+        PUT: http://localhost:8080/moviedirectory/rest/directory/movie
                  Headers:content-type - application/json
                  Body: {
                         	"number":"3",
                         	"title":"Matrix-Reloaded"
                        }
 
-        GET:   http://localhost:8080/moviedirectory/rest/directoryservice/price/0
+        GET: http://localhost:8080/moviedirectory/rest/directory/price/0
                  Headers:content-type - application/json
 
        Server Sent Events(SSE):
                http://localhost:8080/moviedirectory/rest/events/read
 
+
+**sub-resource locator**:
+
+   Sub-resource locator is a concept of plumbing a service(eg:ActorInventory) 
+   as a sub-service to another service(Eg:MoveDirectoryRestService)       
+       
+       POST: http://localhost:8080/moviedirectory/rest/directory/artistinventory?name=kate winslet&movie=titanic
+
+       GET: http://localhost:8080/moviedirectory/rest/directory/artistinventory?name=kate winslet
+                    
