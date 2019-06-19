@@ -51,7 +51,12 @@ deploy the service to either payara or openliberty and access:
    Sub-resource locator is a concept of plumbing a service(eg:ActorInventory) 
    as a sub-service to another service(Eg:MoveDirectoryRestService)       
        
-       POST: http://localhost:8080/moviedirectory/rest/directory/artistinventory?name=kate winslet&movie=titanic
-
-       GET: http://localhost:8080/moviedirectory/rest/directory/artistinventory?name=kate winslet
+       POST: http://localhost:8080/moviedirectory/rest/directory/artistinventory
+              Headers:content-type - application/json
+              parameters: name:kate winslet
+                          movie:titanic
+      
+       GET: http://localhost:8080/moviedirectory/rest/directory/artistinventory
+              Headers:content-type - application/json
+              parameters: name:kate winslet
                     
