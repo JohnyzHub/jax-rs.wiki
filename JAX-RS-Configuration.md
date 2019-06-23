@@ -41,29 +41,3 @@ deploy the service to either payara or openliberty and access:
 
         GET: http://localhost:8080/moviedirectory/rest/directory/price/0
                  Headers:content-type - application/json
-
-       Server Sent Events(SSE):
-               http://localhost:8080/moviedirectory/rest/events/read
-
-
-**sub-resource locator**:
-
-   Sub-resource locator is a concept of plumbing a service(eg:ActorInventory) 
-   as a sub-resource to another service(eg:MoveDirectoryRestService).
-   This feature supports dynamic dispatching.
-
-          ArtistInventory.class
-          TechnicianInventory.class
-
-   Note: The @Path annotation on the sub-resource(eg:ArtistInventory.class) is optional 
-           and application just ignores it. 
-       
-       POST: http://localhost:8080/moviedirectory/rest/directory/inventory/artist
-              Headers:content-type - application/json
-              parameters: name:kate winslet
-                          movie:titanic
-      
-       GET: http://localhost:8080/moviedirectory/rest/directory/inventory/artist
-              Headers:content-type - application/json
-              parameters: name:kate winslet
-                    
