@@ -67,7 +67,7 @@ Long polling is an enhancement of the traditional polling method used in web app
 4. **Server Timeout**:
    - If no new data becomes available within the defined timeout period, the server sends an empty response or an indication that no new data is available to the client.
 
-### Key Characteristics of Long Polling
+### Key Characteristics
 
 - **Reduced Request Frequency**: Long polling helps lower the number of requests sent to the server compared to traditional polling, as clients only poll when they have received a response, rather than at regular intervals.
   
@@ -75,7 +75,7 @@ Long polling is an enhancement of the traditional polling method used in web app
 
 - **HTTP-Protocol Based**: Since long polling utilizes standard HTTP requests and responses, it is compatible with existing web infrastructure, including load balancers and proxies.
 
-### Advantages of Long Polling
+### Advantages
 
 1. **Efficiency**: Long polling reduces the number of requests made to the server by holding connections open, which is beneficial for both server resources and network bandwidth.
 
@@ -85,7 +85,7 @@ Long polling is an enhancement of the traditional polling method used in web app
 
 4. **Better Resource Management**: By reducing the total number of open connections due to fewer requests, long polling can help manage server load better than traditional polling strategies.
 
-### Disadvantages of Long Polling
+### Disadvantages
 
 1. **Complexity in Implementation**: While easier than setting up more advanced technologies, long polling introduces some complexity in managing client-server communication and ensuring timely re-establishment of connections.
 
@@ -95,7 +95,7 @@ Long polling is an enhancement of the traditional polling method used in web app
 
 4. **Connection Limits**: Many web servers impose limits on the maximum number of concurrent connections, which can become a bottleneck with numerous long-polling clients.
 
-### Use Cases for Long Polling
+### Use Cases
 
 Long polling is commonly used in scenarios that require real-time updates but do not necessarily justify the complexity of technologies like WebSockets or Server-Sent Events. These use cases include:
 
